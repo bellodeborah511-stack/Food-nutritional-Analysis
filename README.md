@@ -1,165 +1,166 @@
 FOOD NUTRITIONAL DATA ANALYSIS
 
-1. INTRODUCTION
+INTRODUCTION
 
-Food nutrition plays an important role in understanding the nutritional composition of different food items. This project focuses on analysing food nutrition data to identify variations in nutritional values across different food records.
+This project focuses on analysing food nutritional data to understand the nutritional composition of different food items and categories. The analysis examines calories, protein, carbohydrates, fat and iron to identify important patterns and differences across the dataset.
 
-The analysis examines five major nutritional variables: calories, protein, carbohydrates, fat and iron. Microsoft Excel and Power BI were used to analyse the dataset, identify important findings and present the results through charts and an interactive dashboard.
+Microsoft Excel and Power BI were used to analyse the data, generate insights and present the results through charts and dashboards.
 
-2. PROJECT OBJECTIVES
+The project demonstrates how data analysis and visualization can transform raw data into meaningful information that supports better understanding and interpretation.
 
-The main objectives of this project are to:
+PROJECT QUESTIONS
 
-* Identify food items with the highest and lowest calorie values.
-* Determine food items with the highest and lowest protein values.
-* Identify food categories with the highest average carbohydrate content.
-* Identify food items with the highest and lowest fat values.
-* Determine food items with the highest iron content.
-* Present the findings using charts and dashboards.
-
-3. DATASET DESCRIPTION
-
-The dataset contains 205 food records and 8 columns.
-
-The columns include:
-
-1. Food Name
-2. Category
-3. Calories
-4. Protein
-5. Carbohydrates
-6. Fat
-7. Iron
-8. Vitamin C
-
-The analysis focuses mainly on five nutritional variables: calories, protein, carbohydrates, fat and iron.
-
-4. TOOLS USED
-
-Microsoft Excel
-
-* Data inspection and cleaning.
-* PivotTable analysis.
-* Calculation of maximum, minimum and average nutritional values.
-* Creation of charts and dashboard visualizations.
-
-Microsoft Power BI
-
-* Data visualization.
-* Creation of KPI cards.
-* Development of an interactive dashboard.
-* Presentation of key nutritional findings.
-
-5. PROJECT QUESTIONS
-
-The analysis was guided by the following five questions:
+The analysis was guided by the following questions:
 
 1. Which food items have the highest and lowest calorie values?
 2. Which food items contain the highest and lowest protein values?
 3. Which food categories have the highest average carbohydrate content?
-4. Which food items contain the highest and lowest fat values?
+4. Which food items have the highest and lowest fat values?
 5. Which food items have the highest iron content?
 
-6. METHODOLOGY
+PROJECT OVERVIEW
 
-The project followed these steps:
+The project involved working with a food nutrition dataset containing 205 food records and 8 columns.
 
-Data Inspection and Cleaning
+The dataset was examined and prepared for analysis. Excel PivotTables were used to summarize the nutritional values and answer the project questions. The results were then presented using charts and dashboards in Microsoft Excel and Power BI.
 
-The dataset was inspected and prepared for analysis to ensure it was suitable for the project.
+The major nutritional variables analysed were calories, protein, carbohydrates, fat and iron.
 
-Data Analysis
+DATASET DESCRIPTION
 
-Microsoft Excel PivotTables were used to calculate maximum, minimum and average nutritional values.
+The dataset contains the following columns:
 
-Data Visualization
+* Food Name
+* Category
+* Calories
+* Protein
+* Carbohydrates
+* Fat
+* Iron
+* Vitamin C
 
-Charts were created in Excel to present the results of the analysis.
+The food name and category fields helped identify and group the food items, while the nutritional fields provided the values used for analysis.
 
-Dashboard Development
+TOOLS USED
 
-Power BI was used to develop an interactive dashboard to present key findings and nutritional information in a visual format.
+Microsoft Excel: Used for data preparation, PivotTable analysis, calculations, charts and dashboard development.
 
-7. DATA ANALYSIS AND KEY FINDINGS
+Microsoft Power BI: Used for creating visual reports, KPI cards, charts and an interactive dashboard.
 
-Question 1: Calorie Analysis
+DATA PREPARATION
 
-The analysis identified the highest and lowest calorie values among the food records.
+The dataset was reviewed and prepared before the analysis began. The column names and nutritional fields were examined, and the cleaned records were organized into an Excel table named Food_Nutrition_Dataset.
+
+The cleaned dataset was stored in the FOOD NUTRITION CLEANED DATASET worksheet and used as the source for the analysis.
+
+DATA ANALYSIS AND METHODOLOGY
+
+Microsoft Excel PivotTables were used to answer the five project questions.
+
+The appropriate nutritional fields were placed in the Values section, while food names or categories were placed in the Rows section.
+
+The following calculations were applied:
+
+* Maximum: To identify the highest nutritional values.
+* Minimum: To identify the lowest nutritional values.
+* Average: To calculate the average carbohydrate content across food categories.
+
+For the carbohydrate analysis, the calculation was changed from Sum to Average using Value Field Settings. The results were sorted in descending order to identify the categories with the highest average carbohydrate content.
+
+The summarized results were then used to create charts for comparison and presentation.
+
+ANALYSIS AND KEY FINDINGS
+
+1. Calorie Analysis
+
+The analysis identified the food items with the highest and lowest calorie values.
 
 * Highest calorie value: Garlic bread, frozen – 1,460.
 * Lowest calorie value: Tomatoes, red, ripe, canned, packed in tomato juice – 16.
 
-The findings show considerable variation in calorie content across the food records.
+This shows that calorie content varies considerably across the food items in the dataset.
 
-Question 2: Protein Analysis
+2. Protein Analysis
 
-The protein analysis identified the food items with the highest and lowest protein values.
+The analysis compared protein values across the food records.
 
 * Highest protein value: HORMEL ALWAYS TENDER, Pork Loin Filets, Lemon Garlic-Flavored – 17.80.
-* Lowest protein value: 0.00, recorded by several food items.
+* Lowest protein value: 0.00.
 
-This indicates that protein content varies across the food records.
+Several food items recorded a protein value of zero.
 
-Question 3: Carbohydrate Analysis
+3. Carbohydrate Analysis
 
-The average carbohydrate content was analysed across different food categories.
+The average carbohydrate content was calculated for each food category.
 
-The findings revealed:
+The categories with the highest average carbohydrate values included:
 
-* Dried fruits – 70.51.
-* Jams, syrups and toppings – 67.44.
-* Tortilla, corn and other chips – 60.82.
-* Snacks – 58.40.
-* Potato chips – 55.02.
+Food Category	Average Carbohydrates
+Dried fruits	70.51
+Jams, syrups and toppings	67.44
+Tortilla, corn and other chips	60.82
+Snacks	58.40
+Potato chips	55.02
 
 Dried fruits recorded the highest average carbohydrate content among the categories analysed.
 
-Question 4: Fat Analysis
+4. Fat Analysis
 
 The analysis identified the food items with the highest and lowest fat values.
 
 * Highest fat value: Garlic sauce – 74.02.
-* Lowest fat value: 0.00, recorded by several food items.
+* Lowest fat value: 0.00.
 
 The results show differences in fat content across the food records.
 
-Question 5: Iron Analysis
+5. Iron Analysis
 
-The iron analysis identified the food item with the highest recorded iron content.
+The iron analysis was carried out using the Maximum calculation in Excel PivotTables.
 
-* Highest iron content: Sun-dried tomatoes – 9.09.
+* Highest iron value: Sun-dried tomatoes – 9.09.
 
-This represents the highest recorded iron value among the available food records.
+This identified sun-dried tomatoes as the food item with the highest recorded iron value in the dataset.
 
-8. KEY PERFORMANCE INDICATORS (KPIs)
+EXCEL DASHBOARD DEVELOPMENT
 
-The analysis produced the following average nutritional values:
+After completing the analysis, eight charts were created on the ANALYSIS worksheet to present the results.
 
-* Total food records: 205.
-* Average calories: 243.79.
-* Average protein: 2.85.
-* Average carbohydrates: 25.57.
-* Average fat: 6.02.
-* Average iron: 0.85.
+These charts covered the highest and lowest calorie values, highest and lowest protein values, highest and lowest fat values, highest iron values and food categories with the highest average carbohydrate content.
 
-9. RECOMMENDATIONS
+A separate DASHBOARD worksheet was created to bring the eight visualizations together in one place.
 
-Based on the findings, the following recommendations are suggested:
+The workbook also contained separate worksheets for the cleaned dataset, project questions, analysis, interpretation, executive summary, KPI data and dashboard data.
 
-* Individuals should consider the nutritional composition of foods when making food choices.
-* Food categories should be compared based on their nutritional content.
-* Further analysis should be carried out to understand the relationship between different nutrients.
-* Nutritional data should be regularly reviewed and updated to support accurate analysis.
-* Data visualization tools such as Power BI should be used to make nutritional information easier to understand and interpret.
+This structure helped organize the project and made the results easier to review.
 
-10. CONCLUSION
+POWER BI DASHBOARD DEVELOPMENT
 
-This project demonstrates how Microsoft Excel and Power BI can be used to analyse, interpret and visualize food nutrition data.
+Microsoft Power BI was used to develop a dashboard for presenting the food nutrition analysis.
 
-The analysis identified important differences in the nutritional composition of food items and categories. It also provided practical experience in data inspection, cleaning, PivotTable analysis, data visualization and dashboard development.
+The dashboard included KPI cards for displaying important nutritional indicators, clustered bar charts for comparing values, and a slicer for interactive filtering.
 
-The project highlights the importance of data analysis in transforming raw nutritional information into meaningful insights.
+The dashboard was designed to provide a visual summary of the analysis and make the results easier to understand.
 
-PROJECT TOOLS: Microsoft Excel | Microsoft Power BI
+KEY PERFORMANCE INDICATORS
 
-PROJECT CATEGORY: Data Analysis and Visualization
+The following indicators summarize the nutritional data:
+
+Indicator	Result
+Total Food Records	205
+Average Calories	243.79
+Average Protein	2.85
+Average Carbohydrates	25.57
+Average Fat	6.02
+Average Iron	0.85
+
+These values provide an overview of the nutritional measurements across the dataset.
+
+PROJECT CONCLUSION
+
+The Food Nutritional Data Analysis project provided an opportunity to apply practical data analysis techniques using Microsoft Excel and Power BI.
+
+Through data preparation, PivotTables, calculations and visualization, the project identified important nutritional differences among food items and categories.
+
+Excel provided the platform for organizing and analysing the data, while Power BI helped present the findings through an interactive dashboard.
+
+Overall, the project strengthened practical skills in data analysis, data interpretation, Excel reporting and dashboard development.
