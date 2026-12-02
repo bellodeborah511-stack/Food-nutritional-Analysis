@@ -1,6 +1,6 @@
-
-
 # FOOD NUTRITION DATA ANALYSIS
+
+<img width="1200" height="966" alt="food image" src="https://github.com/user-attachments/assets/d4d73306-862d-4cbd-92cc-c8ef77cf4356" />
 
 ### An Exploratory Analysis of Food Nutritional Values Using Microsoft Excel and Power BI
 
